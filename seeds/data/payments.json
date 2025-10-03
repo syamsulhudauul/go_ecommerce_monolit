@@ -1,0 +1,76 @@
+{
+  "payments": [
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440001",
+      "order_id": "550e8400-e29b-41d4-a716-446655440001",
+      "payment_method": "credit_card",
+      "status": "completed",
+      "amount": 2499.97,
+      "transaction_id": "txn_1234567890abcdef",
+      "payment_details": {
+        "card_last_four": "4242",
+        "card_brand": "visa",
+        "card_exp_month": "12",
+        "card_exp_year": "2025"
+      },
+      "paid_at": "2024-01-15T10:30:00Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440002",
+      "order_id": "550e8400-e29b-41d4-a716-446655440002",
+      "payment_method": "credit_card",
+      "status": "completed",
+      "amount": 1524.95,
+      "transaction_id": "txn_abcdef1234567890",
+      "payment_details": {
+        "card_last_four": "5555",
+        "card_brand": "mastercard",
+        "card_exp_month": "08",
+        "card_exp_year": "2026"
+      },
+      "paid_at": "2024-01-16T14:45:00Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440003",
+      "order_id": "550e8400-e29b-41d4-a716-446655440003",
+      "payment_method": "bank_transfer",
+      "status": "pending",
+      "amount": 366.36,
+      "transaction_id": "txn_bank_transfer_001",
+      "payment_details": {
+        "bank_name": "Chase Bank",
+        "account_last_four": "1234",
+        "routing_number": "021000021"
+      },
+      "paid_at": null
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440004",
+      "order_id": "550e8400-e29b-41d4-a716-446655440004",
+      "payment_method": "e_wallet",
+      "status": "pending",
+      "amount": 554.94,
+      "transaction_id": "txn_paypal_001",
+      "payment_details": {
+        "wallet_provider": "paypal",
+        "wallet_email": "sarah.wilson@example.com"
+      },
+      "paid_at": null
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440005",
+      "order_id": "550e8400-e29b-41d4-a716-446655440005",
+      "payment_method": "credit_card",
+      "status": "completed",
+      "amount": 224.96,
+      "transaction_id": "txn_9876543210fedcba",
+      "payment_details": {
+        "card_last_four": "3782",
+        "card_brand": "amex",
+        "card_exp_month": "03",
+        "card_exp_year": "2027"
+      },
+      "paid_at": "2024-01-18T09:15:00Z"
+    }
+  ]
+}

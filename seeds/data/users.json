@@ -1,0 +1,84 @@
+{
+  "users": [
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440001",
+      "email": "admin@ecommerce.com",
+      "password_hash": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "full_name": "System Administrator",
+      "phone": "+1234567890",
+      "role": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440002",
+      "email": "john.doe@example.com",
+      "password_hash": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "full_name": "John Doe",
+      "phone": "+1234567891",
+      "role": "customer"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440003",
+      "email": "jane.smith@example.com",
+      "password_hash": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "full_name": "Jane Smith",
+      "phone": "+1234567892",
+      "role": "customer"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440004",
+      "email": "mike.johnson@example.com",
+      "password_hash": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "full_name": "Mike Johnson",
+      "phone": "+1234567893",
+      "role": "customer"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440005",
+      "email": "sarah.wilson@example.com",
+      "password_hash": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "full_name": "Sarah Wilson",
+      "phone": "+1234567894",
+      "role": "customer"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440006",
+      "email": "david.brown@example.com",
+      "password_hash": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "full_name": "David Brown",
+      "phone": "+1234567895",
+      "role": "customer"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440007",
+      "email": "emily.davis@example.com",
+      "password_hash": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "full_name": "Emily Davis",
+      "phone": "+1234567896",
+      "role": "customer"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440008",
+      "email": "robert.miller@example.com",
+      "password_hash": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "full_name": "Robert Miller",
+      "phone": "+1234567897",
+      "role": "customer"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440009",
+      "email": "lisa.garcia@example.com",
+      "password_hash": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "full_name": "Lisa Garcia",
+      "phone": "+1234567898",
+      "role": "customer"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440010",
+      "email": "chris.martinez@example.com",
+      "password_hash": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "full_name": "Chris Martinez",
+      "phone": "+1234567899",
+      "role": "customer"
+    }
+  ]
+}

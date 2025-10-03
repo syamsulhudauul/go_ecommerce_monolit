@@ -1,0 +1,766 @@
+{
+  "categories": [
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440001",
+      "name": "Electronics",
+      "slug": "electronics",
+      "description": "Latest gadgets, computers, and electronic devices"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440002",
+      "name": "Fashion & Apparel",
+      "slug": "fashion-apparel",
+      "description": "Clothing, shoes, and accessories for men and women"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440003",
+      "name": "Home & Kitchen",
+      "slug": "home-kitchen",
+      "description": "Furniture, appliances, and kitchen essentials"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440004",
+      "name": "Sports & Outdoors",
+      "slug": "sports-outdoors",
+      "description": "Sports equipment, outdoor gear, and fitness accessories"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440005",
+      "name": "Books & Media",
+      "slug": "books-media",
+      "description": "Books, e-readers, movies, and digital media"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440006",
+      "name": "Health & Beauty",
+      "slug": "health-beauty",
+      "description": "Personal care, cosmetics, and health products"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440007",
+      "name": "Toys & Games",
+      "slug": "toys-games",
+      "description": "Toys, board games, and entertainment for all ages"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440008",
+      "name": "Automotive",
+      "slug": "automotive",
+      "description": "Car accessories, parts, and automotive tools"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440009",
+      "name": "Garden & Outdoor",
+      "slug": "garden-outdoor",
+      "description": "Gardening tools, outdoor furniture, and lawn care"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440010",
+      "name": "Pet Supplies",
+      "slug": "pet-supplies",
+      "description": "Food, toys, and accessories for pets"
+    }
+  ],
+  "products": [
+    {
+      "sku": "ELEC-001",
+      "category_id": "550e8400-e29b-41d4-a716-446655440001",
+      "name": "MacBook Pro 16\" M3 Max",
+      "description": "Apple MacBook Pro 16-inch with M3 Max chip, 36GB RAM, 1TB SSD. Liquid Retina XDR display with ProMotion technology. Up to 22 hours battery life. Perfect for professionals.",
+      "price": 3499,
+      "stock": 45,
+      "image_url": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "ELEC-002",
+      "category_id": "550e8400-e29b-41d4-a716-446655440001",
+      "name": "iPhone 15 Pro Max 256GB",
+      "description": "Apple iPhone 15 Pro Max with A17 Pro chip, titanium design, 256GB storage. Advanced camera system with 5x telephoto zoom. Action button and USB-C connectivity.",
+      "price": 1199,
+      "stock": 120,
+      "image_url": "https://images.unsplash.com/photo-1592286927505-2fd633d6fd4e?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "ELEC-003",
+      "category_id": "550e8400-e29b-41d4-a716-446655440001",
+      "name": "Sony WH-1000XM5 Headphones",
+      "description": "Industry-leading noise canceling wireless headphones with Auto NC Optimizer, crystal clear hands-free calling, and up to 40-hour battery life. Lightweight design with soft fit leather.",
+      "price": 399.99,
+      "stock": 89,
+      "image_url": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "ELEC-004",
+      "category_id": "550e8400-e29b-41d4-a716-446655440001",
+      "name": "Samsung 65\" OLED 4K Smart TV",
+      "description": "Samsung S90C 65-inch OLED 4K TV with Quantum HDR OLED, Neural Quantum Processor, and Dolby Atmos sound. Gaming hub with 144Hz refresh rate and HDMI 2.1 support.",
+      "price": 2199,
+      "stock": 23,
+      "image_url": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "ELEC-005",
+      "category_id": "550e8400-e29b-41d4-a716-446655440001",
+      "name": "DJI Mini 4 Pro Drone",
+      "description": "Compact drone with 4K/60fps HDR video, omnidirectional obstacle sensing, and extended flight time up to 34 minutes. Weighs under 249g, no FAA registration required.",
+      "price": 759,
+      "stock": 34,
+      "image_url": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "ELEC-006",
+      "category_id": "550e8400-e29b-41d4-a716-446655440001",
+      "name": "Apple Watch Series 9 GPS 45mm",
+      "description": "Apple Watch Series 9 with always-on Retina display, S9 SiP, blood oxygen sensor, ECG app, and crash detection. Water resistant 50m. Up to 18 hours battery life.",
+      "price": 429,
+      "stock": 156,
+      "image_url": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "ELEC-007",
+      "category_id": "550e8400-e29b-41d4-a716-446655440001",
+      "name": "Canon EOS R6 Mark II Camera Body",
+      "description": "Full-frame mirrorless camera with 24.2MP sensor, up to 40fps continuous shooting, 6K video recording, and advanced subject detection AF. Professional-grade image quality.",
+      "price": 2499,
+      "stock": 18,
+      "image_url": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "ELEC-008",
+      "category_id": "550e8400-e29b-41d4-a716-446655440001",
+      "name": "PlayStation 5 Console",
+      "description": "Sony PS5 with ultra-high speed SSD, haptic feedback, adaptive triggers, and 3D Audio technology. Includes DualSense wireless controller. 825GB storage.",
+      "price": 499.99,
+      "stock": 67,
+      "image_url": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "ELEC-009",
+      "category_id": "550e8400-e29b-41d4-a716-446655440001",
+      "name": "iPad Pro 12.9\" M2 128GB",
+      "description": "iPad Pro with M2 chip, 12.9-inch Liquid Retina XDR display, 128GB storage. Apple Pencil hover support, ProRes video recording, and all-day battery life.",
+      "price": 1099,
+      "stock": 92,
+      "image_url": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "ELEC-010",
+      "category_id": "550e8400-e29b-41d4-a716-446655440001",
+      "name": "Logitech MX Master 3S Mouse",
+      "description": "Wireless ergonomic mouse with quiet clicks, 8K DPI sensor, USB-C fast charging, and multi-device connectivity. Works on any surface including glass. Customizable buttons.",
+      "price": 99.99,
+      "stock": 234,
+      "image_url": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "FASH-001",
+      "category_id": "550e8400-e29b-41d4-a716-446655440002",
+      "name": "Levi's 501 Original Jeans",
+      "description": "Classic straight fit jeans with button fly. Made from durable denim with a vintage-inspired look. The original jean since 1873. Available in various washes.",
+      "price": 98,
+      "stock": 345,
+      "image_url": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "FASH-002",
+      "category_id": "550e8400-e29b-41d4-a716-446655440002",
+      "name": "Nike Air Max 270 Sneakers",
+      "description": "Men's lifestyle shoes featuring the biggest Max Air unit yet for all-day comfort. Mesh upper with synthetic overlays. Foam midsole for lightweight cushioning.",
+      "price": 150,
+      "stock": 178,
+      "image_url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "FASH-003",
+      "category_id": "550e8400-e29b-41d4-a716-446655440002",
+      "name": "Patagonia Better Sweater Jacket",
+      "description": "Classic fleece jacket with sweater-knit exterior and soft fleece interior. Full-zip design with stand-up collar. Zippered handwarmer pockets. Fair Trade Certified sewn.",
+      "price": 139,
+      "stock": 89,
+      "image_url": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "FASH-004",
+      "category_id": "550e8400-e29b-41d4-a716-446655440002",
+      "name": "Ray-Ban Aviator Sunglasses",
+      "description": "Classic metal aviator sunglasses with G-15 green lenses and gold frames. 100% UV protection. Includes case and cleaning cloth. Timeless style since 1937.",
+      "price": 154,
+      "stock": 267,
+      "image_url": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "FASH-005",
+      "category_id": "550e8400-e29b-41d4-a716-446655440002",
+      "name": "Casio G-Shock Digital Watch",
+      "description": "Shock resistant digital watch with 200M water resistance, LED backlight, stopwatch, countdown timer, and multi-function alarm. Durable resin case and strap.",
+      "price": 89.99,
+      "stock": 445,
+      "image_url": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "FASH-006",
+      "category_id": "550e8400-e29b-41d4-a716-446655440002",
+      "name": "Adidas Originals Trefoil Hoodie",
+      "description": "Classic pullover hoodie with kangaroo pocket and adjustable drawcord hood. Soft French terry fabric. Large Trefoil logo on chest. Ribbed cuffs and hem.",
+      "price": 65,
+      "stock": 298,
+      "image_url": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "FASH-007",
+      "category_id": "550e8400-e29b-41d4-a716-446655440002",
+      "name": "The North Face Backpack 28L",
+      "description": "Versatile daypack with FlexVent suspension system, padded laptop sleeve, front bungee system, and multiple organization pockets. Durable water repellent finish.",
+      "price": 89,
+      "stock": 156,
+      "image_url": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "FASH-008",
+      "category_id": "550e8400-e29b-41d4-a716-446655440002",
+      "name": "Calvin Klein Cotton T-Shirt 3-Pack",
+      "description": "Classic crew neck t-shirts made from soft cotton. Slim fit design with iconic logo waistband. Machine washable. Versatile wardrobe essentials.",
+      "price": 42.5,
+      "stock": 523,
+      "image_url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "FASH-009",
+      "category_id": "550e8400-e29b-41d4-a716-446655440002",
+      "name": "Vans Old Skool Sneakers",
+      "description": "Iconic skate shoe with durable canvas and suede upper, padded collar, signature side stripe, and vulcanized rubber waffle outsole. Classic style meets comfort.",
+      "price": 65,
+      "stock": 389,
+      "image_url": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "FASH-010",
+      "category_id": "550e8400-e29b-41d4-a716-446655440002",
+      "name": "Fossil Leather Wallet",
+      "description": "Bifold leather wallet with multiple card slots, ID window, and bill compartments. Full-grain leather construction. RFID blocking protection. Comes in gift box.",
+      "price": 48,
+      "stock": 178,
+      "image_url": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "HOME-001",
+      "category_id": "550e8400-e29b-41d4-a716-446655440003",
+      "name": "Dyson V15 Cordless Vacuum",
+      "description": "Powerful cordless vacuum with laser illumination, LCD screen showing particle count, and up to 60 minutes runtime. HEPA filtration captures 99.99% of particles.",
+      "price": 649.99,
+      "stock": 45,
+      "image_url": "https://images.unsplash.com/photo-1558317374-067fb5f30001?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "HOME-002",
+      "category_id": "550e8400-e29b-41d4-a716-446655440003",
+      "name": "Ninja Foodi 14-in-1 Air Fryer",
+      "description": "8-quart XL capacity air fryer with 14 cooking functions including air fry, roast, bake, broil, and dehydrate. Digital display with 50 recipes included. Dishwasher safe parts.",
+      "price": 229.99,
+      "stock": 67,
+      "image_url": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "HOME-003",
+      "category_id": "550e8400-e29b-41d4-a716-446655440003",
+      "name": "Vitamix E310 Blender",
+      "description": "Professional-grade blender with 48oz container, variable speed control, and aircraft-grade stainless steel blades. Self-cleaning feature. 5-year warranty.",
+      "price": 349.95,
+      "stock": 34,
+      "image_url": "https://images.unsplash.com/photo-1570222094114-d054a817e56b?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "HOME-004",
+      "category_id": "550e8400-e29b-41d4-a716-446655440003",
+      "name": "KitchenAid Stand Mixer 5Qt",
+      "description": "Iconic tilt-head stand mixer with 10 speeds and stainless steel bowl. Includes flat beater, dough hook, and wire whip. Compatible with 10+ attachments.",
+      "price": 449.99,
+      "stock": 56,
+      "image_url": "https://images.unsplash.com/photo-1578269174936-2709b6aeb913?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "HOME-005",
+      "category_id": "550e8400-e29b-41d4-a716-446655440003",
+      "name": "iRobot Roomba j7+ Robot Vacuum",
+      "description": "Smart robot vacuum with automatic dirt disposal, PrecisionVision navigation to avoid obstacles, and Imprint Smart Mapping. Works with Alexa and Google Assistant.",
+      "price": 799.99,
+      "stock": 41,
+      "image_url": "https://images.unsplash.com/photo-1563207153-f403bf289096?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "HOME-006",
+      "category_id": "550e8400-e29b-41d4-a716-446655440003",
+      "name": "Nespresso Vertuo Plus Coffee Maker",
+      "description": "Single-serve coffee and espresso machine with Centrifusion technology. Brews 5 cup sizes. One-touch operation with automatic capsule ejection. Includes 12 capsules.",
+      "price": 179,
+      "stock": 123,
+      "image_url": "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "HOME-007",
+      "category_id": "550e8400-e29b-41d4-a716-446655440003",
+      "name": "Casper Original Mattress Queen",
+      "description": "Medium-firm memory foam mattress with zoned support, breathable open-cell foam, and durable base foam. 100-night trial and 10-year warranty. Bed-in-a-box delivery.",
+      "price": 1095,
+      "stock": 28,
+      "image_url": "https://images.unsplash.com/photo-1505693314120-0d443867891c?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "HOME-008",
+      "category_id": "550e8400-e29b-41d4-a716-446655440003",
+      "name": "West Elm Mid-Century Desk",
+      "description": "Modern desk with solid wood legs and engineered wood top. Two drawers with soft-close mechanism. Wire management. Available in walnut or white oak finish.",
+      "price": 699,
+      "stock": 15,
+      "image_url": "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "HOME-009",
+      "category_id": "550e8400-e29b-41d4-a716-446655440003",
+      "name": "Pottery Barn Comfort Sectional",
+      "description": "L-shaped sectional sofa with down-blend cushions, solid wood frame, and performance fabric. Seats 5 comfortably. Reversible chaise configuration.",
+      "price": 2499,
+      "stock": 8,
+      "image_url": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "HOME-010",
+      "category_id": "550e8400-e29b-41d4-a716-446655440003",
+      "name": "Le Creuset Dutch Oven 5.5Qt",
+      "description": "Enameled cast iron Dutch oven with tight-fitting lid. Superior heat retention and distribution. Oven safe to 500°F. Lifetime warranty. Multiple colors available.",
+      "price": 379.95,
+      "stock": 72,
+      "image_url": "https://images.unsplash.com/photo-1556909212-d5b604d0c90d?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "SPORT-001",
+      "category_id": "550e8400-e29b-41d4-a716-446655440004",
+      "name": "Peloton Bike+ with Touchscreen",
+      "description": "Premium indoor cycling bike with 23.8\" rotating HD touchscreen, automatic resistance control, and immersive classes. Includes cycling shoes and weights.",
+      "price": 2495,
+      "stock": 22,
+      "image_url": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "SPORT-002",
+      "category_id": "550e8400-e29b-41d4-a716-446655440004",
+      "name": "Bowflex SelectTech 552 Dumbbells",
+      "description": "Adjustable dumbbells that replace 15 sets of weights. Range from 5 to 52.5 lbs per dumbbell. Space-saving design with easy weight selection dial.",
+      "price": 399,
+      "stock": 45,
+      "image_url": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "SPORT-003",
+      "category_id": "550e8400-e29b-41d4-a716-446655440004",
+      "name": "Yeti Tundra 45 Cooler",
+      "description": "Rotomolded construction cooler with 3 inches of PermaFrost insulation. Bear-resistant, ColdLock gasket, and holds ice for days. 45-quart capacity.",
+      "price": 325,
+      "stock": 67,
+      "image_url": "https://images.unsplash.com/photo-1619735750437-5c8c7aae37d8?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "SPORT-004",
+      "category_id": "550e8400-e29b-41d4-a716-446655440004",
+      "name": "Garmin Forerunner 265 GPS Watch",
+      "description": "Advanced running watch with AMOLED display, training readiness score, running dynamics, and multi-band GPS. Up to 13 days battery life in smartwatch mode.",
+      "price": 449.99,
+      "stock": 89,
+      "image_url": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "SPORT-005",
+      "category_id": "550e8400-e29b-41d4-a716-446655440004",
+      "name": "Osprey Atmos AG 65 Backpack",
+      "description": "Backpacking pack with Anti-Gravity suspension system, adjustable harness and hipbelt, integrated rain cover, and multiple access points. 65L capacity.",
+      "price": 290,
+      "stock": 34,
+      "image_url": "https://images.unsplash.com/photo-1622260614153-03223fb72052?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "SPORT-006",
+      "category_id": "550e8400-e29b-41d4-a716-446655440004",
+      "name": "Wilson Evolution Basketball",
+      "description": "Official size indoor basketball with composite leather cover. Moisture-absorbing microfiber technology. Laid-in composite channels for superior grip.",
+      "price": 64.99,
+      "stock": 178,
+      "image_url": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "SPORT-007",
+      "category_id": "550e8400-e29b-41d4-a716-446655440004",
+      "name": "REI Co-op Flash Air 2 Tent",
+      "description": "Ultralight 2-person backpacking tent with freestanding design. DAC Featherlite poles, waterproof fly, and vestibules. Trail weight 2 lbs 1 oz.",
+      "price": 399,
+      "stock": 23,
+      "image_url": "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "SPORT-008",
+      "category_id": "550e8400-e29b-41d4-a716-446655440004",
+      "name": "TaylorMade Stealth 2 Driver",
+      "description": "Golf driver with 60X Carbon Twist Face, thru-slot speed pocket, and advanced aerodynamics. 460cc head with adjustable loft sleeve. Right-handed, regular flex.",
+      "price": 599.99,
+      "stock": 41,
+      "image_url": "https://images.unsplash.com/photo-1535131749006-b7f58c99034b?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "SPORT-009",
+      "category_id": "550e8400-e29b-41d4-a716-446655440004",
+      "name": "CamelBak Crux Reservoir 3L",
+      "description": "Hydration reservoir with ergonomic handle, quick-seal cap, and on/off valve. BPA-free, taste-free, and antimicrobial. Easy to fill and clean.",
+      "price": 45,
+      "stock": 234,
+      "image_url": "https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "SPORT-010",
+      "category_id": "550e8400-e29b-41d4-a716-446655440004",
+      "name": "Black Diamond Spot 400 Headlamp",
+      "description": "Waterproof LED headlamp with 400 lumens, red night vision, dimming, strobe modes, and PowerTap technology. Uses 4 AAA batteries. IPX8 rated.",
+      "price": 49.95,
+      "stock": 156,
+      "image_url": "https://images.unsplash.com/photo-1534353436294-0dbd4bddc908?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "BOOK-001",
+      "category_id": "550e8400-e29b-41d4-a716-446655440005",
+      "name": "Atomic Habits by James Clear",
+      "description": "Transformative guide to building good habits and breaking bad ones. Practical strategies backed by science. Over 15 million copies sold worldwide. Hardcover edition.",
+      "price": 27,
+      "stock": 456,
+      "image_url": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "BOOK-002",
+      "category_id": "550e8400-e29b-41d4-a716-446655440005",
+      "name": "The Midnight Library by Matt Haig",
+      "description": "International bestseller about infinite possibilities and second chances. A dazzling novel about choices and the infinite lives we could live. Paperback edition.",
+      "price": 17.99,
+      "stock": 289,
+      "image_url": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "BOOK-003",
+      "category_id": "550e8400-e29b-41d4-a716-446655440005",
+      "name": "Kindle Paperwhite 16GB",
+      "description": "Waterproof e-reader with 6.8\" glare-free display, adjustable warm light, and weeks of battery life. 16GB storage holds thousands of books. Includes USB-C charging.",
+      "price": 149.99,
+      "stock": 145,
+      "image_url": "https://images.unsplash.com/photo-1589998059171-988d887df646?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "BOOK-004",
+      "category_id": "550e8400-e29b-41d4-a716-446655440005",
+      "name": "Dune: Deluxe Edition by Frank Herbert",
+      "description": "Science fiction masterpiece in stunning deluxe edition. Slipcased hardcover with foil stamping. Winner of Nebula and Hugo awards. Essential reading.",
+      "price": 45,
+      "stock": 123,
+      "image_url": "https://images.unsplash.com/photo-1541963463532-d68292c34b19?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "BOOK-005",
+      "category_id": "550e8400-e29b-41d4-a716-446655440005",
+      "name": "Bose SoundLink Flex Speaker",
+      "description": "Portable Bluetooth speaker with deep, clear sound. Waterproof and dustproof (IP67). Up to 12 hours battery. Built-in microphone for calls. Rugged design.",
+      "price": 149,
+      "stock": 198,
+      "image_url": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "BEAUTY-001",
+      "category_id": "550e8400-e29b-41d4-a716-446655440006",
+      "name": "Dyson Supersonic Hair Dryer",
+      "description": "Intelligent heat control fast-drying hair dryer. Prevents extreme heat damage. 5 attachments included. Quiet operation and lightweight design.",
+      "price": 429,
+      "stock": 67,
+      "image_url": "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "BEAUTY-002",
+      "category_id": "550e8400-e29b-41d4-a716-446655440006",
+      "name": "CeraVe Moisturizing Cream 19oz",
+      "description": "Daily face and body moisturizer with hyaluronic acid and 3 essential ceramides. MVE technology for 24-hour hydration. Fragrance-free, non-comedogenic.",
+      "price": 19.99,
+      "stock": 567,
+      "image_url": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "BEAUTY-003",
+      "category_id": "550e8400-e29b-41d4-a716-446655440006",
+      "name": "The Ordinary Niacinamide 10% + Zinc 1%",
+      "description": "High-strength vitamin and mineral serum to reduce blemishes and congestion. Balances sebum production. Vegan, cruelty-free. 30ml bottle.",
+      "price": 6.8,
+      "stock": 892,
+      "image_url": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "BEAUTY-004",
+      "category_id": "550e8400-e29b-41d4-a716-446655440006",
+      "name": "Philips Sonicare DiamondClean",
+      "description": "Electric toothbrush with 5 modes, pressure sensor, and smart timer. Removes up to 10x more plaque. Rechargeable with glass charging cup. 2 week battery life.",
+      "price": 189.99,
+      "stock": 134,
+      "image_url": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "BEAUTY-005",
+      "category_id": "550e8400-e29b-41d4-a716-446655440006",
+      "name": "Theragun Prime Massage Gun",
+      "description": "Percussive therapy device with 4 attachments and 5 speeds. Quiet operation, ergonomic grip, and 2-hour battery life. Relieves muscle tension and soreness.",
+      "price": 299,
+      "stock": 78,
+      "image_url": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "TOY-001",
+      "category_id": "550e8400-e29b-41d4-a716-446655440007",
+      "name": "LEGO Creator Expert Roller Coaster",
+      "description": "Advanced building set with 4124 pieces. Features working chain lift, 3 trains, and modular sections. Includes 11 minifigures. For ages 16+.",
+      "price": 379.99,
+      "stock": 34,
+      "image_url": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "TOY-002",
+      "category_id": "550e8400-e29b-41d4-a716-446655440007",
+      "name": "Nintendo Switch OLED Model",
+      "description": "Gaming console with vibrant 7-inch OLED screen, enhanced audio, wide adjustable stand, and 64GB internal storage. Includes dock and Joy-Con controllers.",
+      "price": 349.99,
+      "stock": 89,
+      "image_url": "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "TOY-003",
+      "category_id": "550e8400-e29b-41d4-a716-446655440007",
+      "name": "Monopoly: Ultimate Banking Edition",
+      "description": "Electronic banking version of classic Monopoly with bank cards and ultimate banking unit. Instant transactions, property auctions. For 2-4 players ages 8+.",
+      "price": 29.99,
+      "stock": 234,
+      "image_url": "https://images.unsplash.com/photo-1611891487769-84e8a1c6e128?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "TOY-004",
+      "category_id": "550e8400-e29b-41d4-a716-446655440007",
+      "name": "Ravensburger 2000pc Puzzle",
+      "description": "Premium quality jigsaw puzzle with softclick technology. Pieces fit perfectly with virtually no dust. Beautiful imagery. Finished size 38.5\" x 29.5\".",
+      "price": 34.99,
+      "stock": 167,
+      "image_url": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "TOY-005",
+      "category_id": "550e8400-e29b-41d4-a716-446655440007",
+      "name": "LEGO Star Wars: The Clone Wars Set",
+      "description": "Star Wars clone troopers set with 224 pieces. Features lightsaber, lightsaber stand, and 3 droids. Ages 10+.",
+      "price": 249.99,
+      "stock": 45,
+      "image_url": "https://images.unsplash.com/photo-1611891487769-84e8a1c6e128?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "AUTO-001",
+      "category_id": "550e8400-e29b-41d4-a716-446655440008",
+      "name": "Michelin Defender T+H All-Season Tire",
+      "description": "Premium all-season tire with MaxTouch Construction for longer tread life. Excellent wet and dry traction. 80,000 mile warranty. Size 225/60R16.",
+      "price": 189.99,
+      "stock": 120,
+      "image_url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "AUTO-002",
+      "category_id": "550e8400-e29b-41d4-a716-446655440008",
+      "name": "Bosch ICON Windshield Wipers",
+      "description": "Premium beam wiper blades with dual rubber technology. All-weather performance with streak-free wiping. Easy installation. Set of 2 - 24\" and 18\".",
+      "price": 49.99,
+      "stock": 234,
+      "image_url": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "AUTO-003",
+      "category_id": "550e8400-e29b-41d4-a716-446655440008",
+      "name": "Chemical Guys Car Wash Kit",
+      "description": "Complete car wash and detailing kit with premium microfiber towels, wash mitt, soap, and tire shine. Professional results at home.",
+      "price": 79.99,
+      "stock": 156,
+      "image_url": "https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "AUTO-004",
+      "category_id": "550e8400-e29b-41d4-a716-446655440008",
+      "name": "Garmin DriveSmart 65 GPS Navigator",
+      "description": "6.95\" GPS navigator with voice-activated navigation, live traffic updates, and smartphone connectivity. Preloaded maps of North America.",
+      "price": 199.99,
+      "stock": 89,
+      "image_url": "https://images.unsplash.com/photo-1551830820-330a71b99659?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "AUTO-005",
+      "category_id": "550e8400-e29b-41d4-a716-446655440008",
+      "name": "WeatherTech All-Weather Floor Mats",
+      "description": "Custom-fit floor mats with advanced surface design for maximum protection. Laser measured for perfect fit. Easy to clean and maintain.",
+      "price": 129.99,
+      "stock": 178,
+      "image_url": "https://images.unsplash.com/photo-1609521263047-f8f205293f24?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "GARDEN-001",
+      "category_id": "550e8400-e29b-41d4-a716-446655440009",
+      "name": "DeWalt 20V MAX Cordless Drill",
+      "description": "Compact and lightweight cordless drill with 15 clutch settings. LED light for dark spaces. Includes battery, charger, and carrying case.",
+      "price": 149.99,
+      "stock": 145,
+      "image_url": "https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "GARDEN-002",
+      "category_id": "550e8400-e29b-41d4-a716-446655440009",
+      "name": "Fiskars Steel Bypass Pruning Shears",
+      "description": "Professional-grade pruning shears with precision-ground steel blades. Ergonomic design reduces hand fatigue. Lifetime warranty.",
+      "price": 24.99,
+      "stock": 267,
+      "image_url": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "GARDEN-003",
+      "category_id": "550e8400-e29b-41d4-a716-446655440009",
+      "name": "Miracle-Gro Potting Mix 2 cu ft",
+      "description": "Premium potting soil that feeds plants for up to 6 months. Grows plants twice as big. Perfect for containers and raised beds.",
+      "price": 12.99,
+      "stock": 345,
+      "image_url": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "GARDEN-004",
+      "category_id": "550e8400-e29b-41d4-a716-446655440009",
+      "name": "Craftsman 25cc Gas String Trimmer",
+      "description": "Lightweight gas-powered string trimmer with easy start technology. Dual line cutting head and adjustable handle. 2-year warranty.",
+      "price": 179.99,
+      "stock": 67,
+      "image_url": "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "GARDEN-005",
+      "category_id": "550e8400-e29b-41d4-a716-446655440009",
+      "name": "Rain Bird Sprinkler System Kit",
+      "description": "Complete drip irrigation kit for gardens up to 100 sq ft. Includes timer, tubing, emitters, and stakes. Water-saving design.",
+      "price": 89.99,
+      "stock": 123,
+      "image_url": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "PET-001",
+      "category_id": "550e8400-e29b-41d4-a716-446655440010",
+      "name": "Blue Buffalo Life Protection Dog Food",
+      "description": "Natural dry dog food with real chicken, brown rice, and vegetables. No chicken by-product meals. Supports immune system health. 30 lb bag.",
+      "price": 54.99,
+      "stock": 189,
+      "image_url": "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "PET-002",
+      "category_id": "550e8400-e29b-41d4-a716-446655440010",
+      "name": "KONG Classic Dog Toy Large",
+      "description": "Durable rubber dog toy that bounces unpredictably. Perfect for stuffing with treats. Helps clean teeth and gums. Made in USA.",
+      "price": 13.99,
+      "stock": 456,
+      "image_url": "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "PET-003",
+      "category_id": "550e8400-e29b-41d4-a716-446655440010",
+      "name": "Purina Pro Plan Cat Food",
+      "description": "High-protein dry cat food with real salmon as the first ingredient. Supports healthy immune system and shiny coat. 16 lb bag.",
+      "price": 42.99,
+      "stock": 234,
+      "image_url": "https://images.unsplash.com/photo-1574144611937-0df059b5ef3e?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "PET-004",
+      "category_id": "550e8400-e29b-41d4-a716-446655440010",
+      "name": "FURminator deShedding Tool",
+      "description": "Professional deshedding tool that reduces shedding by up to 90%. Stainless steel edge reaches deep undercoat. For large dogs.",
+      "price": 39.99,
+      "stock": 178,
+      "image_url": "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=800",
+      "is_active": true
+    },
+    {
+      "sku": "PET-005",
+      "category_id": "550e8400-e29b-41d4-a716-446655440010",
+      "name": "PetSafe Automatic Pet Feeder",
+      "description": "Programmable automatic pet feeder with portion control. Holds up to 5 lbs of dry food. Battery backup and dishwasher-safe bowl.",
+      "price": 89.99,
+      "stock": 145,
+      "image_url": "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=800",
+      "is_active": true
+    }
+  ]
+}
